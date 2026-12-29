@@ -20,11 +20,33 @@ What each kind of data holds, and how times are written, is in [the shape of the
 
 ## Required (rough draft)
 
-1. Never put subtitles or effects over an area that must stay visible.
+1. Never put subtitles or effects over an area that must stay visible. When there is no other place, leave the subtitle or the effect out and say which one it is.
 2. Give a reason for each effect.
-3. Keep picture and sound in time.
-4. Blur the areas to blur that the list of footage names. People and other things that must not be shown would otherwise stay in the video.
+3. Keep picture and sound within 0.1 seconds of each other. A step that is out of time with the song looks like a mistake.
+4. Blur the areas to blur that the list of footage names. Keep them blurred when the picture is enlarged or moved. People and other things that must not be shown would otherwise stay in the video.
 5. When the time of a sentence in the script is outside the proposed cuts, say which sentence it is. Do not drop it silently.
+6. When the video of two cameras is used together, show the same moment, within 0.1 seconds. Otherwise the arrows on the screen do not match the movement of the feet.
+7. When a person hands back a corrected editing timeline, do not change what they corrected.
+
+The 0.1 seconds in 3 and 6 is a provisional number. Nobody has measured it. The sample made by hand decides it.
+
+## To check with a sample made by hand
+
+These are guesses or not decided yet, so they are not requirements. The guesses come from the [plan for DDR](https://github.com/sa-kei728/reelweave-research/blob/main/plans/ddr.md) (in Japanese).
+
+From the reactions of viewers, after publishing:
+
+- **Subtitles:** when the spoken words are also shown as subtitles, is the challenge clear without sound?
+- **The whole body:** does showing the player make clear who takes on what? Should it be next to the screen of the game, or take turns with it?
+- **Numbers:** must the measure of difficulty, such as the steps in one second, be on the screen, and not only in the voice?
+- **Keeping the result open:** do the subtitles or the effects give away the result too early?
+
+By the person who makes the sample, while making it:
+
+- **The shape of the picture:** upright or wide? Do the arrows, the feet, and the subtitles fit in it without covering each other?
+- **The size of text:** what percentage of the height of the picture could be read on a phone?
+- **Being out of time:** from how many seconds is it noticeable, for the sound and for the video of two cameras?
+- **Effects and blur:** which kinds of effects were used, and why? Did the blur have to follow a moving person?
 
 ## Not in scope
 
@@ -35,8 +57,8 @@ What each kind of data holds, and how times are written, is in [the shape of the
 
 | To decide | How to decide it |
 |---|---|
-| The kinds of effects | The research "Know-how of videos that people like" |
-| The size of text that can be read on a phone | The research "Criteria for layout and encoding" |
+| The kinds of effects | The research "Know-how of videos that people like", and the sample made by hand |
+| The size of text that can be read on a phone | The research "Criteria for layout and encoding", and the sample made by hand |
 | The format to hand to other editors | Decide by trying it with the editor in use |
 
 ## Rules for a wrapper
