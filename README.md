@@ -46,7 +46,29 @@ The original tool: FFmpeg
 - Do not build again what the original tool has. Add only the decisions about how to adjust it, and the conversion to the data that is passed on.
 - Keep a way to hand settings to the original tool as they are.
 - Record the version in use, and make it possible to replace the tool with another one.
-- Check the terms and the license of the original tool before using it, and write them here. This has not been checked yet.
+- Check the terms and the license of the original tool before using it, and write them here.
+
+### The license of FFmpeg
+
+Checked on 2026-12-30 in the documents of FFmpeg, [License and Legal Considerations](https://ffmpeg.org/legal.html) and [LICENSE.md](https://redirect.github.com/FFmpeg/FFmpeg/blob/master/LICENSE.md), and in the [FAQ about the GNU licenses](https://www.gnu.org/licenses/gpl-faq.html). This is our reading, and not legal advice.
+
+- **The license:** LGPL 2.1 or later. When a build uses a part under the GPL, the GPL 2 or later applies to all of FFmpeg.
+- **Parts under the GPL:** for example the external libraries `libx264` and `libx265`, and the filters `boxblur`, `delogo`, and `eq`. They are in a build only when it was made with `--enable-gpl`.
+- **Using it without passing it on:** the GPL sets no conditions. The license of a program does not, in general, apply to the videos made with it.
+- **Builds that nobody may pass on:** those made with `--enable-nonfree`.
+
+So this project does the following:
+
+- Run FFmpeg as a separate program, through its command. Do not link its libraries.
+- Do not put FFmpeg into this repository, and do not distribute it. Each user installs it.
+- Record the version and the build options that `ffmpeg -version` prints. They show which license applies to that build.
+
+The documents do not settle these points:
+
+- **Patents:** FFmpeg says that it does not know whether it uses patented methods, and names H.264 as an example. It sees little reason to worry in private use, and possible problems in commercial products.
+- **Where one program ends:** whether a tool that only runs the command is a separate program is in the end a legal question. The FAQ says that programs that talk through command-line arguments are normally separate.
+
+Check again before distributing FFmpeg together with this project, linking its libraries, or selling a product that contains it.
 
 ## Rules to keep
 
