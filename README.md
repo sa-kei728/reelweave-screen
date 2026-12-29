@@ -11,14 +11,20 @@ Layout and compositing. It decides the place and the time of video, subtitles, a
 
 ## Data passed on
 
-- **Takes:** the proposed cuts, the script, the voice, and areas to keep visible
-- **Gives:** the list of the layout and the effects, the editing timeline, the composited video, and the subtitles
+- **Takes:** the proposed cuts, the list of footage, the clues, the script, the voice, and the areas to keep visible. The proposed cuts alone are enough to run. The others can be missing
+- **Gives:** the editing timeline, the composited video, and the subtitle file
+
+The place on the screen, the kind of each effect, and its reason are all in the editing timeline. There is no separate list of the layout and the effects. A person can correct the editing timeline and hand it back, and the compositing reads the same file.
+
+What each kind of data holds, and how times are written, is in [the shape of the data](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) of `reelweave-core` (Japanese).
 
 ## Required (rough draft)
 
 1. Never put subtitles or effects over an area that must stay visible.
 2. Give a reason for each effect.
 3. Keep picture and sound in time.
+4. Blur the areas to blur that the list of footage names. People and other things that must not be shown would otherwise stay in the video.
+5. When the time of a sentence in the script is outside the proposed cuts, say which sentence it is. Do not drop it silently.
 
 ## Not in scope
 
