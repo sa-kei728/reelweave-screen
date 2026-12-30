@@ -36,7 +36,7 @@ The owner wants this in the future. It is not decided whether the first video ha
 
 - **A moving picture of a character:** put a talking character over the video, with a moving mouth, blinking eyes, and changing expressions. The place and the time are in the editing timeline, as for subtitles and effects.
 
-This project takes pictures or video with a transparent background, and puts them over the video. Another tool draws the character and makes it move. The candidates and the reasons are in [D-7](docs/decisions/D-7.md) (in Japanese).
+This project takes pictures or video with a transparent background, decides which one to show when, and puts them over the video. So it can switch between a few pictures. Drawing the character, and making one picture move as Live2D does, is the work of another tool. The candidates and the reasons are in [D-7](docs/decisions/D-7.md) (in Japanese).
 
 Do not put the pictures of a character into this repository. Their terms are separate from the terms of the voice, so check them before using the pictures.
 
