@@ -30,6 +30,16 @@ What each kind of data holds, and how times are written, is in [the shape of the
 
 The 0.1 seconds in 3 and 6 is a provisional number. Nobody has measured it. The sample made by hand decides it.
 
+## Wanted later (rough draft)
+
+The owner wants this in the future. It is not decided whether the first video has it, and nothing is built for it yet.
+
+- **A moving picture of a character:** put a talking character over the video, with a moving mouth, blinking eyes, and changing expressions. The place and the time are in the editing timeline, as for subtitles and effects.
+
+This project takes pictures or video with a transparent background, decides which one to show when, and puts them over the video. So it can switch between a few pictures. Drawing the character, and making one picture move as Live2D does, is the work of another tool. The candidates and the reasons are in [D-7](docs/decisions/D-7.md) (in Japanese).
+
+Do not put the pictures of a character into this repository. Their terms are separate from the terms of the voice, so check them before using the pictures.
+
 ## To check with a sample made by hand
 
 These are guesses or not decided yet, so they are not requirements. The guesses come from the [plan for DDR](https://github.com/sa-kei728/reelweave-research/blob/main/plans/ddr.md) (in Japanese).
@@ -52,6 +62,7 @@ By the person who makes the sample, while making it:
 
 - Decisions about what to keep.
 - Adjusting the quality and the size for publishing.
+- Drawing a character, and making it move with a tool such as Live2D.
 
 ## Not decided yet
 
@@ -60,6 +71,9 @@ By the person who makes the sample, while making it:
 | The kinds of effects | The research "Know-how of videos that people like", and the sample made by hand |
 | The size of text that can be read on a phone | The research "Criteria for layout and encoding", and the sample made by hand |
 | The format to hand to other editors | Decide by trying it with the editor in use |
+| How to make the character move: switching between a few pictures, or Live2D | Try switching between pictures first, when a video is to have a character |
+| What the mouth follows: the loudness of the voice, or the time of each sound | Try the loudness first. It needs only the sound file |
+| What to do when the character would cover an area to keep visible, or a subtitle | Ask the owner before the first video that has a character |
 
 ## Rules for a wrapper
 
